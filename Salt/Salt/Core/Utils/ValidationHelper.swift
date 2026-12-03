@@ -13,20 +13,15 @@ struct ValidationHelper {
         return emailPredicate.evaluate(with: email)
     }
 
-    // Password validation: minimum 10 characters, must contain numbers and special characters
+    // Password validation: minimum 8 characters, must contain a number
+    // (the web funnel and backend use the same rules)
     static func isValidPassword(_ password: String) -> Bool {
         // Check minimum length
-        guard password.count >= 10 else { return false }
+        guard password.count >= 8 else { return false }
 
         // Check for at least one number
         let numberRegex = ".*[0-9]+.*"
-        let hasNumber = NSPredicate(format: "SELF MATCHES %@", numberRegex).evaluate(with: password)
-
-        // Check for at least one special character
-        let specialCharacterRegex = ".*[!@#$%^&*(),.?\":{}|<>]+.*"
-        let hasSpecialCharacter = NSPredicate(format: "SELF MATCHES %@", specialCharacterRegex).evaluate(with: password)
-
-        return hasNumber && hasSpecialCharacter
+        return NSPredicate(format: "SELF MATCHES %@", numberRegex).evaluate(with: password)
     }
 
     // Validate full name (not empty, at least 2 characters)

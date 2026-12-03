@@ -69,7 +69,7 @@ final class SetNewPasswordViewModel: ObservableObject {
         guard ValidationHelper.isValidPassword(password.inputText) else {
             print("SetNewPasswordViewModel: Password validation failed")
             var updated = password
-            updated.errorText = String(localized: "Password must be at least 10 characters with numbers and special characters.")
+            updated.errorText = String(localized: "Password must be at least 8 characters and include a number.")
             password = updated
             print("SetNewPasswordViewModel: errorText set to: \(password.errorText ?? "nil")")
             return
