@@ -36,7 +36,7 @@ struct SetNewPasswordView: View {
                                         .foregroundColor(Color.black)
                                         .font(Font.custom("OpenSans-Regular", size: 16))
 
-                                    Text("Enter your new password below. Make sure it's at least 10 characters with numbers and special characters.")
+                                    Text("Enter your new password below. Make sure it's at least 8 characters and includes a number.")
                                         .foregroundColor(Color("GrayText"))
                                         .font(Font.custom("OpenSans-Regular", size: 14))
                                         .lineSpacing(4)

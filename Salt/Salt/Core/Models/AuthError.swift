@@ -21,7 +21,7 @@ enum AuthError: LocalizedError {
         case .invalidEmail:
             return String(localized: "Please enter a valid email address.")
         case .weakPassword:
-            return String(localized: "Password must be at least 10 characters with numbers and special characters.")
+            return String(localized: "Password must be at least 8 characters and include a number.")
         case .passwordsDoNotMatch:
             return String(localized: "Passwords do not match.")
         case .emailAlreadyInUse:

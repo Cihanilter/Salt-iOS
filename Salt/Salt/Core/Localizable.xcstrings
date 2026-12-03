@@ -2678,12 +2678,12 @@
         }
       }
     },
-    "Enter your new password below. Make sure it's at least 10 characters with numbers and special characters." : {
+    "Enter your new password below. Make sure it's at least 8 characters and includes a number." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Yeni şifrenizi aşağıya girin. Şifreniz en az 10 karakter olmalı ve rakam ile özel karakter içermelidir."
+            "value" : "Yeni şifrenizi aşağıya girin. Şifreniz en az 8 karakter olmalı ve bir rakam içermelidir."
           }
         }
       }
@@ -5152,12 +5152,12 @@
         }
       }
     },
-    "Password must be at least 10 characters with numbers and special characters." : {
+    "Password must be at least 8 characters and include a number." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Şifre en az 10 karakter olmalı ve rakam ile özel karakter içermelidir."
+            "value" : "Şifre en az 8 karakter olmalı ve bir rakam içermelidir."
           }
         }
       }
